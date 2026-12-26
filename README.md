@@ -72,8 +72,19 @@ That gave the start-up commands. The protocol is described in [docs/protocol.md]
 
 ## Thanks
 
-[p2pro-ios-viewer](https://github.com/maggo1404/p2pro-ios-viewer) did this first for the Thermal Master P2 Pro. It showed
-that the iAP2 handshake works without Apple hardware, and the video format is the same. The code here is written separately.
+[p2pro-ios-viewer](https://github.com/maggo1404/p2pro-ios-viewer) did this first, for the Thermal Master P2 Pro on Windows.
+It showed that the iAP2 handshake works without Apple hardware. The first tests here used its handshake code, and the frame
+layout and shutter commands come from its work. The code in this repo was then rewritten, because that project has no license.
+
+If you have a P2 Pro, or want to see a full app (live view, estimated temperatures, measuring tools, streaming), go there.
+
+### What's different here
+
+- A different camera, the Topdon TC002C, on Linux
+- Both temperature ranges, and how the app switches between them
+- The app was recorded with a Raspberry Pi 4 passing the data through, not a hardware USB analyzer
+- A shorter start: 137 commands, without the large data upload that the P2 Pro's app sends
+- A flat recording can be used to reduce the glow around the edges
 
 ## License
 
