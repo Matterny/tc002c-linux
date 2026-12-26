@@ -1,0 +1,5 @@
+__pycache__/
+*.tc2
+*.bin
+*.log
+captures/
