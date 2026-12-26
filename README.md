@@ -74,3 +74,8 @@ That gave the start-up commands. The protocol is described in [docs/protocol.md]
 
 [p2pro-ios-viewer](https://github.com/maggo1404/p2pro-ios-viewer) did this first for the Thermal Master P2 Pro. It showed
 that the iAP2 handshake works without Apple hardware, and the video format is the same. The code here is written separately.
+
+## License
+
+Copyright (C) 2026 Matterny. GPL v3 or later, see [LICENSE](LICENSE): if you share a changed version or a program built on
+this code, share its source under the same license. There is no warranty.

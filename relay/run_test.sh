@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (C) 2026 Matterny
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Test relay.py without a phone, on a virtual USB port. Run as root with the dummy_hcd kernel module loaded.
 # First a fake camera that echoes everything, then the real camera streaming through the relay.
 cd "$(dirname "$0")"; for b in /sys/bus/usb/devices/usb*; do grep -qi dummy $b/product && B=$(cat $b/busnum); done

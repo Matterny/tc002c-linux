@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 Matterny
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Turn a tc002c.py recording into a picture: render.py IN.tc2 OUT.png [FLAT.tc2]   (needs numpy and Pillow)
 FLAT is a recording of something even that fills the view, in the same range. It removes the glow around the edges.
 Brighter is warmer. The values are raw sensor counts, not degrees."""

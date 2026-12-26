@@ -1,4 +1,6 @@
 #!/bin/bash
+# Copyright (C) 2026 Matterny
+# SPDX-License-Identifier: GPL-3.0-or-later
 # relay_mode.sh on|off - a Raspberry Pi 4's USB-C port as a device, low power, relay starts at boot; or undo it exactly. Then reboot.
 set -e; HERE=$(cd "$(dirname "$0")" && pwd); C=${CONFIG:-/boot/firmware/config.txt}; B=$C.before-relay; U=/etc/systemd/system/tc002-relay.service
 case "$1" in

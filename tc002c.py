@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 Matterny
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Topdon TC002C (iPhone USB-C thermal camera) on Linux, without a phone.
 
 The camera is an Apple accessory, not a webcam. This plays the phone's part of the iAP2 handshake, sends the

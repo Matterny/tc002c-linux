@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 Matterny
+# SPDX-License-Identifier: GPL-3.0-or-later
 """USB relay: iPhone <-> this Linux board (pretends to be the TC002C) <-> real TC002C, recording both ways.
 Run as root:  relay.py [--udc NAME] [--cam-bus 1] [--fake] [--once]
 Captures go to ./captures/relay_*.bin (all data) and .txt (events and app->camera data).

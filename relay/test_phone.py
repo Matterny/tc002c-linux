@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Matterny
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Plays the phone against the relay's virtual copy of the camera: test_phone.py BUS   (see run_test.sh)"""
 import os, struct, sys, time
 import usb.core, usb.util
